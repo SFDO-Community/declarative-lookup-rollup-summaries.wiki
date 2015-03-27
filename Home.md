@@ -1,5 +1,4 @@
-# Welcome to the declarative-lookup-rollup-summaries wiki!
-
+Welcome to the declarative-lookup-rollup-summaries wiki!
 (This wiki is a work in progress)
 
 #Installing DLRS
