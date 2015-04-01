@@ -1,4 +1,21 @@
 (This page is under construction)
+You can write any where clause that's valid into the tool. A good way to play around with how to create multiple criteria is to use the Query tool in the Workbench (https://workbench.developerforce.com/query.php). You'll see a section called "Filter results by:" where you can create some conditions and see the WHERE clause that's generated from that.
+
+#Multiple Parameters
+
+## AND
+The following criteria would be valid:
+StageName='Closed Won' AND RecordTypeId= 'XXXXXXXXXXXXXXXX'
+You would need to include StageName and RecordTypeId in the fields list.
+
+related issue #41
+
+## OR
+Make sure to wrap the query with parenthesis:
+
+`(CRITERIA1 OR Criteria2)`
+
+related issue #138
 
 #Date Literals
 Date literals can be used but are tricky, because as time advances the trigger will not know to re-evaluate the rollup unless the child record changes.
