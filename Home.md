@@ -17,14 +17,17 @@ Enter the API name of the lookup field on the Child Object relating to the Paren
 ### Relationship Criteria (Optional)
 If you would like to filter the Child Object records that get summarized enter the SOQL WHERE query here.
 
-e.g. `Amount > 200`
+e.g. `Amount > 200 AND Stage = 'Closed Won'`
 
 [Examples & Details](https://github.com/afawcett/declarative-lookup-rollup-summaries/wiki/Relationship-Criteria-(SOQL-Queries))
 
 ### Relationship Criteria Fields
 Any field used in the Relationship Criteria needs to be entered here, one field per line
 e.g.
-`
+```
+Amount
+Stage
+```
 
 ## Rollup Details
 ### Field to Aggregate
