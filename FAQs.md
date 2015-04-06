@@ -13,3 +13,4 @@ related issue [#138](https://github.com/afawcett/declarative-lookup-rollup-summa
 * Now you should see a record listed in the Lookup Rollup Summary Schedule Items list
 * Let your schedule run
 * Check Recent Lookup Rollup Summary Logs
+* Check Setup > Jobs > Scheduled Jobs & Apex Jobs
