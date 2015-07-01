@@ -14,9 +14,28 @@ Once you have a new style generated test in Sandbox, if you try to either explic
 
 # Solutions Today
 
-In order to address errors preventing code coverage, its likely you will need a developer to help. If your lucky it may just be a need to run the Change Set or Manage Child Trigger deployments by another user that satisifies whatever other Apex Trigger validation logic is throwing the error. 
+In order to address errors preventing code coverage, its likely you will need a developer to help. If your lucky it may just be a need to run the Change Set or Manage Child Trigger deployments by another user that satisfies whatever other Apex Trigger validation logic is throwing the error. 
 
 If your not lucky, it maybe that the rather basic generate code to insert a child object record needs some field values assigned to it. Where the test constructs the child object, in the bit between the braces you can populate other fields. This will require a developer in Sandbox to edit the test and deploy it via Change Sets to accomplish this. Note that if you manage to get the generated trigger and test into production via Change Sets, there is no need to use the Manage Child Trigger button in production, just tick the Active field on the rollup and your set.
+
+Once you can see the underlying error resulting from the simplistic generated test code failure. Which is likely caused by validation in another child object trigger. You should hopefully be able to see from the error message which fields might need populating to enhance the test code to get the generated trigger to be invoked and thus covered code coverage wise. 
+
+While you do this, an easier way to reproduce what the test is failing with is to run the line of test code via Developer Console Execute Anonymous, which you can do in production (if your changeset is failing) or sandbox as it happens... 
+
+Something like this... (where Opportunity is your child)
+
+    SavePoint sp = Database.setSavepoint();
+    dlrs.RollupService.testHandler(new Opportunity());
+    Database.rollback(sp);
+
+**NOTE:** If you don't understand the errors your getting from the child object triggers, you may need to contact the developer or package owner to get them to use Subscriber Support and run the above to get more details.
+
+Study the errors you get and adjust the second line to populate required fields and/or insert dummy related records to associate. Once you have a working code snippet, paste the lines between the first and last lines into the test code and retry running and deploying the test.
+
+    SavePoint sp = Database.setSavepoint();
+    dlrs.RollupService.testHandler(
+       new Opportunity(SomeRequiredField__c = 'AValue', SomeOtherRequiredField__c = 'AnotherValue'));
+    Database.rollback(sp);
 
 # Solutions Going Forward
 
