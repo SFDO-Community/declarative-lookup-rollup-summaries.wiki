@@ -30,7 +30,7 @@ Something like this... (where Opportunity is your child)
 
 **NOTE:** If you don't understand the errors your getting from the child object triggers, you may need to contact the developer or package owner to get them to use Subscriber Support and run the above to get more details.
 
-Study the errors you get and adjust the second line to populate required fields and/or insert dummy related records to associate. Once you have a working code snippet, paste the lines between the first and last lines into the test code and retry running and deploying the test.
+Study the errors you get and adjust the second line to populate required fields and/or insert dummy related records to associate. Once you have a working code snippet (like the example below), paste the lines between the first and last lines into the test code and retry running and deploying the test.
 
     SavePoint sp = Database.setSavepoint();
     dlrs.RollupService.testHandler(
