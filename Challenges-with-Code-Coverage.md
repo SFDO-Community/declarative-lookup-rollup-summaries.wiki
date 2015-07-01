@@ -14,7 +14,9 @@ Once you have a new style generated test in Sandbox, if you try to either explic
 
 # Solutions Today
 
-In order to address errors preventing code coverage, its likely you will need a developer to help. If your lucky it may just be a need to run the Change Set or Manage Child Trigger deployments by another user that satisifies whatever other Apex Trigger validation logic is throwing the error. If your not lucky, it maybe that the rather basic generate code to insert a child object record needs some field values assigned to it. Where the test constructs the child object, in the bit between the braces you can populate other fields. This will require a developer in Sandbox to edit the test and deploy it via Change Sets to accomplish this.
+In order to address errors preventing code coverage, its likely you will need a developer to help. If your lucky it may just be a need to run the Change Set or Manage Child Trigger deployments by another user that satisifies whatever other Apex Trigger validation logic is throwing the error. 
+
+If your not lucky, it maybe that the rather basic generate code to insert a child object record needs some field values assigned to it. Where the test constructs the child object, in the bit between the braces you can populate other fields. This will require a developer in Sandbox to edit the test and deploy it via Change Sets to accomplish this. Note that if you manage to get the generated trigger and test into production via Change Sets, there is no need to use the Manage Child Trigger button in production, just tick the Active field on the rollup and your set.
 
 # Solutions Going Forward
 
