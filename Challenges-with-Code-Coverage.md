@@ -2,7 +2,7 @@
 
 The tool works its magic because it dynamically deploys an Apex Trigger into the org that differs the actual processing of the rollup into the package. The processing is driven by the Rollup definitions the user defines. The tool, like a real developer is subject to the same Apex deployment rules, e.g. code coverage and require an Apex Test to cover the trigger code it generates. 
 
-As its a machine generated test its not very bright, often its just enough to cause the dummy child object record insert to fire the generated trigger and cover the code. However if the child object has some validation (typically another Apex trigger) that prevents the generated trigger executing you can see a code coverage error. 
+As its a machine generated test its not very bright, often its just enough to cause the dummy child object record insert to fire the generated trigger and cover the code. However if the child object has some validation (typically another Apex trigger) that prevents the generated trigger executing you can see a code coverage (or other other, such as null point exception) error. 
 
 This can be seen variably, as trigger execution order is not fixed on the platform, so sometimes the generated trigger may fire first and other times not. Also this issue is mostly only seen when your deploying to production (either via Change Set or using Manage Child Trigger in production) because only production insists on test coverage, so the problem may go unnoticed in Sandbox. 
 
