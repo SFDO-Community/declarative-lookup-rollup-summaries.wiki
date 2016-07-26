@@ -7,12 +7,12 @@ Welcome to the declarative-lookup-rollup-summaries wiki!
 You can either install the [managed package](https://appexchange.salesforce.com/listingDetail?listingId=a0N3000000B45gWEAR) which will save you space against your app and tab limits, or you can install the latest unmanaged package into Production or a Sandbox with the links in the [Package Release History in the README](https://github.com/afawcett/declarative-lookup-rollup-summaries/blob/master/README.markdown)
 
 Here is the App and Objects that are installed. You can see there are two permission sets that can be used to give access.
-![Installed Components](images/InstalledComponents.PNG)
+![Installed Components](https://raw.githubusercontent.com/wiki/afawcett/declarative-lookup-rollup-summaries/images/InstalledComponents.PNG)
 
 ## Permissions
 You can install the package fro Admins only and open up permissions for all users/profiles with the options below or install for all users.
 
-![Install for Admins](images/Install-Admins-Only.PNG)
+![Install for Admins](https://raw.githubusercontent.com/wiki/afawcett/declarative-lookup-rollup-summaries/images/Install-Admins-Only.PNG)
 
 There are two types of DLRS Users:
 
@@ -24,7 +24,7 @@ Then there is the users that don't directly use the tool, but indirectly invoke 
 
 ### Assigning Permissions
 - You can click on Permission itself **Lookup Rollup Summaries - Process Rollups** and there is a button **Manage Assignments**. From the page that is displayed you can create a List View to filter for the users you want, tick them and click **Add Assignments**.
-![Process Rollups Permission Set](images/Process-Rollups.PNG)
+![Process Rollups Permission Set](https://raw.githubusercontent.com/wiki/afawcett/declarative-lookup-rollup-summaries/images/Process-Rollups.PNG)
 - You can update a **Profile** by giving **Read** access to the following objects, **Lookup Rollup Summaries**, **Lookup Rollup Summary Logs** and **Lookup Rollup Summary Schedule Items**.
 - Finally, if you didn't find the first option useful enough, you may want can try out the free The Permissioner tool on [AppExchange](https://appexchange.salesforce.com/listingDetail?listingId=a0N30000008XYMlEAO).  
 
@@ -33,11 +33,11 @@ You can also [Read the Salesforce documentation on installing and permissions](h
 ## Professional Edition
 It is now possible to install the managed package in a Lightning Professional Edition and configure entries to trigger Process Builder to action the declarative roll up summary. (per [341](https://github.com/afawcett/declarative-lookup-rollup-summaries/issues/341))
 
-![Process Builder Sharing Mode](images/Process-Builder-Sharing-Mode.PNG)
+![Process Builder Sharing Mode](https://raw.githubusercontent.com/wiki/afawcett/declarative-lookup-rollup-summaries/images/Process-Builder-Sharing-Mode.PNG)
 
 # Creating a New Lookup Rollup Summary
 
-![Manage Lookup Rollups Screen](/images/Manage-Lookups.PNG)
+![Manage Lookup Rollups Screen](https://raw.githubusercontent.com/wiki/afawcett/declarative-lookup-rollup-summaries/images/Manage-Lookups.PNG)
 ## Lookup Relationship
 ### Parent Object
 Enter the API name of the object in salesforce.com that you want the rollup summary to be stored on
