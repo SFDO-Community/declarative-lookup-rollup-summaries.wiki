@@ -4,6 +4,7 @@ Welcome to the declarative-lookup-rollup-summaries wiki!
 
 #Installing DLRS
 
+You can either install the [managed package](https://appexchange.salesforce.com/listingDetail?listingId=a0N3000000B45gWEAR) which will save you space against your app and tab limits, or you can install the latest unmanaged package into Production or a Sandbox with the links in the [Package Release History in the README](https://github.com/afawcett/declarative-lookup-rollup-summaries/blob/master/README.markdown)
 
 ## Permissions
 There are two types of DLRS Users:
