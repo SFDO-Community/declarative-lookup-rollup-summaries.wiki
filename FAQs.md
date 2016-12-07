@@ -14,3 +14,6 @@ related issue [#138](https://github.com/afawcett/declarative-lookup-rollup-summa
 * Let your schedule run
 * Check Recent Lookup Rollup Summary Logs
 * Check Setup > Jobs > Scheduled Jobs & Apex Jobs
+
+# How do I install this app?
+
