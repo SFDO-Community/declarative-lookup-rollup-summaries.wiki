@@ -1,4 +1,6 @@
-Welcome to the declarative-lookup-rollup-summaries wiki!
+Welcome to the declarative-lookup-rollup-summaries wiki! 
+
+**USAGE:** Please read this in conjunction with other blogs and articles found in the [documentation section](https://github.com/afawcett/declarative-lookup-rollup-summaries#documentation)
 
 (This wiki is a work in progress)
 
