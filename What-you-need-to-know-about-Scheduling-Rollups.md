@@ -3,7 +3,8 @@ Depending on your needs there are two ways to schedule, please read carefully.
 - **Scheduled Full Calculate**, also know as **Schedule Calculate** is just setting up automation to press the Calculate button for you 
 - **Scheduled Incremental Calculate**, also known as **Calculation Mode - Schedule** is to have DLRS not run in realtime but in batches based on when you run an Apex job.
 
-When using the **Schedule Full Calculate** option below, you **DO NOT** need an Apex Trigger and you should set the **Calculate Mode field** to **Process Builder** (you do not have to use the rollup from Process Builder). This allows you to Activate the rollup without requiring an Apex Trigger to be deployed. **DO NOT** mix the two options  on the same rollup, as this will result in records being created in **Lookup Rollup Summary Schedule Items** never being cleared down.
+## IMPORTANT NOTE
+When using the **Schedule Full Calculate** option below, you **DO NOT** need an Apex Trigger and you should set the **Calculate Mode field** to **Process Builder** (you do not have to use the rollup from Process Builder). This allows you to Activate the rollup without requiring an Apex Trigger to be deployed. **DO NOT** mix the two options  on the same rollup, as this will result in records being created in **Lookup Rollup Summary Schedule Items** that are never being cleared down (the RollupJob normally does this).
  
 # Scheduled Incremental Calculate
 **Calculation Mode field set to Schedule, Trigger Required**
