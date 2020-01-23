@@ -12,7 +12,7 @@ Here is the App and Objects that are installed. You can see there are two permis
 ![Installed Components](https://raw.githubusercontent.com/wiki/afawcett/declarative-lookup-rollup-summaries/images/InstalledComponents.PNG)
 
 ## Permissions
-You can install the package fro Admins only and open up permissions for all users/profiles with the options below or install for all users.
+You can install the package for Admins only and open up permissions for all users/profiles with the options below or install for all users.
 
 ![Install for Admins](https://raw.githubusercontent.com/wiki/afawcett/declarative-lookup-rollup-summaries/images/Install-Admins-Only.PNG)
 
