@@ -4,7 +4,7 @@ The field ``dlrs__LookupRollupSummary__c`` on the Custom Object ``dlrs__LookupRo
 
 Also note that if you have configured a new rollup since installing this version of the tool you may also be seeing this error when working with child records associated with Scheduled rollups. This error is also resolved by following the steps below. 
 
-```dlrs.RollupService.RollupValidationException: Scheduled rollups are running in legacy mode and are unable to resolve corresponding shadow rollups. Please visit the Lookup Rollup Summary Health tab for more information and steps to resolve.``` 
+```dlrs.RollupService.RollupValidationException: Scheduled rollups are running in legacy mode and are unable to resolve corresponding shadow rollups. Please visit the Lookup Rollup Summary Tools tab for more information and steps to resolve.``` 
 
 **What do I do?**
 
