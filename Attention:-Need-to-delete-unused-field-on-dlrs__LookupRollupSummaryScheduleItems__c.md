@@ -10,7 +10,7 @@ Also note that if you have configured a new rollup since installing this version
 
 - Run a report or create list view on the **Lookup Rollup Summary Schedule Items** object that filters for records that do not contain a value in the ``Lookup Rollup Summary 2`` field. If you have records like this its possible they are very old, since this field has been being populated since v1.15 and beyond. If you want you can delete these records and re-run a full calculate for the associated Rollups.
 - Next you need to go to the **Object Manager** in **Setup** and find the **Lookup Rollup Summary Schedule Items** object. Locate the field **Lookup Rollup Summary** (its a Master-Detail) with the API name ``dlrs__LookupRollupSummary__c``. 
-- Delete this field. This will not effect any of your org data as it is was purely used for the operation of the tool in prior releases and is now no longer needed.
+- Delete this field and don't worry about accidentally deleting others the platform will block this. This will not effect any of your org data as it is was purely used for the operation of the tool in prior releases and is now no longer needed.
 
 
 
