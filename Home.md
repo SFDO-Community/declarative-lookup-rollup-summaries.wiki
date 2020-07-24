@@ -84,13 +84,13 @@ Choose your calculation mode carefully. **Using realtime can run into performanc
 Using Scheduled Incremental Calculation or using Process Builder with a Scheduled Action are good ways to avoid issues.
 
 * Scheduled
-** Run a full or incremental calculate on a schedule with Scheduled Apex
+  * Run a full or incremental calculate on a schedule with Scheduled Apex
 * Process Builder
-** Call the DLRS Apex Action from a Process builder either as an immediate or scheduled action
+  * Call the DLRS Apex Action from a Process builder either as an immediate or scheduled action
 * Realtime
-** Uses the child trigger to immediately calculate rollups
+  * Uses the child trigger to immediately calculate rollups
 * Developer
-** Allows you to call DLRS from your own apex without using the DLRS trigger
+  * Allows you to call DLRS from your own apex without using the DLRS trigger
 
 
 
