@@ -1,7 +1,8 @@
 # Scheduling Options
-Depending on your needs there are two ways to schedule, please read carefully.
+Depending on your needs there are three ways to schedule, please read carefully.
 - **Scheduled Full Calculate**, also know as **Schedule Calculate** is just setting up automation to press the Calculate button for you 
 - **Scheduled Incremental Calculate**, also known as **Calculation Mode - Schedule** is to have DLRS not run in realtime but in batches based on when you run an Apex job.
+- **Process Builder - Scheduled Action**, is to have Process Builder call a specific rollup in a Scheduled Action
 
 ## IMPORTANT NOTE
 When using the **Schedule Full Calculate** option below, you **DO NOT** need an Apex Trigger and you should set the **Calculate Mode field** to **Process Builder** (you do not have to use the rollup from Process Builder). This allows you to Activate the rollup without requiring an Apex Trigger to be deployed. **DO NOT** mix the two options  on the same rollup, as this will result in records being created in **Lookup Rollup Summary Schedule Items** that are never being cleared down (the RollupJob normally does this).
@@ -17,3 +18,9 @@ In place of DLRS record running in realtime when a record is edited that would n
 This is like pressing the "Calculate" button.  It does an entire recalculation of the parent object.  This allows you to set up a schedule to it so you don't have to remember to come in and press it on a set timeline.  It does allow you to set up a WHERE on the parent so it doesn't scan the entire parent object if you don't need it to. This is unique to EACH dlrs record. So you need to set it up on EACH dlrs record you want to recalculate on a schedule.  This is mostly used when you have Date/Time variables used in your relationship criteria as once the date/time passes the record might not be edited but you want the rollup data to be recalculated to show the correct new value. Note you **DO NOT** need schedule the RollupJob yourself in this mode. Note that the class **RollupCalculateJobSchedulable** is scheduled by this button for you.
 
 **Failures:** If updates to the parent records fail they will only be retried when the next full calculate runs again. Failures are stored in Lookup Rollup Summary Log, check this regularly. Log records are cleared once parent records are updated. This is [a good blog for automating monitoring](https://www.dandonin.com/2017/05/24/automated-error-alerts-and-mass-delete-error-records/).
+
+# Process Builder - Scheduled Actions
+**Calculate Mode field set to Process Builder, No Trigger Required** 
+You can use Process Builder with a Scheduled Action, instead of an Immediate Action, and control the delay in processing. It will call the Parent account and recalculate the specified rollup. Create a `Call Apex` action in Process Builder and select the DLRS `Calculates a rollup` class.
+
+
