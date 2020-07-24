@@ -74,9 +74,27 @@ This is useful if you are concatenating
 
 ### Aggregate Result Field
 Where on the Parent to place/write the result
+
 ### Active
 Must be set to Active to Calculate manually now or to set as Realtime.  In order to set as Active you must deploy the child trigger.
+
 ### Calculation Mode
+Choose your calculation mode carefully. **Using realtime can run into performance issues and Apex CPU limits.** See [Scheduling](https://github.com/afawcett/declarative-lookup-rollup-summaries/wiki/What-you-need-to-know-about-Scheduling-Rollups) and [Performance Issues FAQ](https://github.com/afawcett/declarative-lookup-rollup-summaries/wiki/FAQs#how-do-i-optimize-dlrs-i-am-running-into-apex-cpu-limits-or-other-performance-issues)
+
+Using Scheduled Incremental Calculation or using Process Builder with a Scheduled Action are good ways to avoid issues.
+
+* Scheduled
+** Run a full or incremental calculate on a schedule with Scheduled Apex
+* Process Builder
+** Call the DLRS Apex Action from a Process builder either as an immediate or scheduled action
+* Realtime
+** Uses the child trigger to immediately calculate rollups
+* Developer
+** Allows you to call DLRS from your own apex without using the DLRS trigger
+
+
+
+
 ### Calculate Job Id
 
 ## Text Rollups
