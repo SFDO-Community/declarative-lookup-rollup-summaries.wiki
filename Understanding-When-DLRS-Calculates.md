@@ -4,6 +4,7 @@ There are three main settings that you should understand:
 *    Realtime
 *    Scheduled
 *    Full Calculate
+
 Though their names may seem self-explanatory, please read below for some important detail.
 
 **Realtime** means that as soon as a child record is created or updated the rollup will run on save. (Technically, it will only run if the fields listed in the Field to Aggregate or Criteria fields of the rollup are edited.) This is triggered by an Apex trigger that DLRS installs on the child object. Setting a DLRS to Realtime reduces Salesforce performance, as every update to a child record causes the DLRS to run. But the hit is usually small and in many cases it makes sense to have instantaneous monitoring of data. For example, it would be confusing if newly inserted Payment records didn't immediately update the rollups on their parent Opportunity. Realtime can be a wider performance danger if it runs in a context with other automations, such as Flow or Process Builder, which could result in looping automations and eventually hit Salesforce governor limits.
