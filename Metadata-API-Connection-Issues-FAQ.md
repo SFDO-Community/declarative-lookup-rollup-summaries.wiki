@@ -5,6 +5,8 @@ To **configure** rollups with this tool your user needs a connection and permiss
 - Author Apex (needed to use Manage Child Triggers button)
 - Customize Application (needed to use Manage Rollup Summaries tab to update Custom Metadata)
 
+**Note: **The above our powerful permissions please review fully before enabling - typically these are enabled for Admin users.
+
 **Known Issues**
 - Release v2.12 incorrectly stated the Remote Site was created when it was not
 - Starting with v2.13 of the too the Welcome page has been fixed and enhanced to improve the setup experience
