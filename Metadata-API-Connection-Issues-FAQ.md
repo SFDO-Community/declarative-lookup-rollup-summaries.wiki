@@ -9,5 +9,5 @@ To **configure** rollups with this tool your user needs a connection and permiss
 
 **Known Issues**
 - Release v2.12 Welcome tab incorrectly stated in some cases the Remote Site was created when it was not
-- Starting with v2.13 of the too the Welcome page has been fixed and enhanced to improve the setup experience
+- Starting with v2.13 of the Welcome tab has been fixed and enhanced to improve the setup experience
 - Session based IP restrictions can interfere with the tool, see [here](https://github.com/afawcett/declarative-lookup-rollup-summaries#usage-information-and-known-issues).
