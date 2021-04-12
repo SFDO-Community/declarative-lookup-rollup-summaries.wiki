@@ -8,6 +8,6 @@ To **configure** rollups with this tool your user needs a connection and permiss
 **Note:** The above are powerful permissions [please review fully before enabling](https://help.salesforce.com/articleView?id=000198725&r=https:%2F%2Fwww.google.com%2F&type=1) - typically these are enabled for Admin users.
 
 **Known Issues**
-- Release v2.12 Welcome tab incorrectly stated the Remote Site was created when it was not
+- Release v2.12 Welcome tab incorrectly stated in some cases the Remote Site was created when it was not
 - Starting with v2.13 of the too the Welcome page has been fixed and enhanced to improve the setup experience
 - Session based IP restrictions can interfere with the tool, see [here](https://github.com/afawcett/declarative-lookup-rollup-summaries#usage-information-and-known-issues).
