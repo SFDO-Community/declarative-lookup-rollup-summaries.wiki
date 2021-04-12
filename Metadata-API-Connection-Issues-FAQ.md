@@ -3,7 +3,7 @@ To **configure** rollups with this tool your user needs a connection and permiss
 - API Access
 - Metadata API Access or Modify All Data
 - Author Apex (needed to use Manage Child Triggers button)
-- Customize Application (needed to use Manage Rollup Summaries tab)
+- Customize Application (needed to use Manage Rollup Summaries tab to update Custom Metadata)
 
 **Known Issues**
 - Release v2.12 incorrectly stated the Remote Site was created when it was not
