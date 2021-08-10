@@ -5,8 +5,6 @@ Depending on your needs there are three ways to schedule, please read carefully.
 - **Process Builder - Scheduled Action**, is to have Process Builder call a specific rollup in a Scheduled Action
 
 ## IMPORTANT NOTE
-I'm trying to update it to this, but I'm getting errors when I try to
-save the page:
 When using the **Schedule Full Calculate** option below, you **DO
 NOT** need an Apex Trigger, but it's perfectly fine to still use one
 (required for the Scheduled or Realtime calculation modes). If you
