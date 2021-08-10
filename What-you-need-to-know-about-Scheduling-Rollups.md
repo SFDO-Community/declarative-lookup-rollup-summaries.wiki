@@ -5,7 +5,19 @@ Depending on your needs there are three ways to schedule, please read carefully.
 - **Process Builder - Scheduled Action**, is to have Process Builder call a specific rollup in a Scheduled Action
 
 ## IMPORTANT NOTE
-When using the **Schedule Full Calculate** option below, you **DO NOT** need an Apex Trigger and you should set the **Calculate Mode field** to **Process Builder** (you do not have to use the rollup from Process Builder). This allows you to Activate the rollup without requiring an Apex Trigger to be deployed. **DO NOT** mix the two options  on the same rollup, as this will result in records being created in **Lookup Rollup Summary Schedule Items** that are never being cleared down (the RollupJob normally does this).
+I'm trying to update it to this, but I'm getting errors when I try to
+save the page:
+When using the **Schedule Full Calculate** option below, you **DO
+NOT** need an Apex Trigger, but it's perfectly fine to still use one
+(required for the Scheduled or Realtime calculation modes). If you
+want to run full recalculations without a trigger, you can set the
+**Calculate Mode field** to **Process Builder** or **Developer** (you
+do not have to use the rollup from Process Builder or from Apex code).
+This allows you to Activate the rollup without requiring an Apex
+Trigger to be deployed. As mentioned before, it's OK to use Scheduled
+or Realtime modes and also have full recalculations running on a
+schedule, just make sure that if you are using Scheduled mode you
+schedule the RollupJob Apex class, as described below.
  
 # Scheduled Incremental Calculate
 **Calculation Mode field set to Schedule, Trigger Required**
