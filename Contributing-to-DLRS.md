@@ -73,6 +73,8 @@ Every task from the Community or from our team should end up as an Issue that ca
   * **a Feature Request** - label as an Enhancement
 * Once an Issue is Labeled, it is up to the members of that Team to decided if/when to start working on it by adding it to their Project Board, and placing a Release Milestone on it, and an owner. This should not be done by people outside the team.
 
+If the issue is a duplicate, you can mark it as a Duplicate with the label, close it, and point it to a parent issue.
+
 ## [GitHub Labels](https://github.com/SFDO-Community/declarative-lookup-rollup-summaries/labels?q=team)
 Every task should be labeled with the appropriate team above. It would be great if all team members can help triage and tag tasks, but after the backlog is sorted this will primarily be a Community Support team task. Issues should also be tagged with Labels like: 
 * bug
