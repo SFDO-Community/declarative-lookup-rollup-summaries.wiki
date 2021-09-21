@@ -1,6 +1,19 @@
 Notes and actions from the fortnightly dev office hours call:
 
-**16th SEPTEMBER**
+**(2) 30th SEPTEMBER**
+
+**Agenda Items:**
+
+* Architecture walk through
+
+* Review of previous actions
+
+* Discuss DoR, DoD
+
+* Start to construct backlog
+
+
+**(1) 16th SEPTEMBER**
 **Attendees:** SK, DR, AF, P, RB, RD, AB
 
 **Points discussed:**
@@ -30,15 +43,3 @@ Notes and actions from the fortnightly dev office hours call:
 * AF to review open PRs to provide guidance and commentary for the team
 
 * AF to prepare architecture walk through for the next session (September 30th)
-
-**30th SEPTEMBER**
-
-**Agenda Items:**
-
-* Architecture walk through
-
-* Review of previous actions
-
-* Discuss DoR, DoD
-
-* Start to construct backlog
