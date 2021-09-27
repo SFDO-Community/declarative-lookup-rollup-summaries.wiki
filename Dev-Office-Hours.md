@@ -4,14 +4,13 @@ Notes and actions from the fortnightly dev office hours call:
 
 **Agenda Items:**
 
-* Architecture walk through
-
 * Review of previous actions
 
 * Discuss DoR, DoD
 
 * Start to construct backlog
 
+* Architecture walk through
 
 **(1) 16th SEPTEMBER**
 **Attendees:** SK, DR, AF, P, RB, RD, AB
