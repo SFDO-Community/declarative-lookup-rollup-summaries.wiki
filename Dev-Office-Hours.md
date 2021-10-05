@@ -1,16 +1,33 @@
 Notes and actions from the fortnightly dev office hours call:
 
 **(2) 30th SEPTEMBER**
+** Attendees:** SF, DR, AF, RS, SC, P, AB
 
-**Agenda Items:**
+**Points discussed:**
 
-* Review of previous actions
+* The outstanding PRs were discussed, as they need to be merged as a pre-requisite to any upcoming development work; either if a task is to be worked on from the dev project (so that it can be worked on with the standardised formatting) or if Winter 22 testing reveals an issue which needs fixing.
 
-* Discuss DoR, DoD
+* Once the two PRs are merged, beta package generation will then be done for testing purposes.
 
-* Start to construct backlog
+* The dev backlog, or its absence at the moment, was discussed. There were questions as to how the items will flow from being on the issues board, perhaps with a dev team tag, to being in the dev project's Kanban board.
 
-* Architecture walk through
+* A further query was asked about the strategy for the content/theme of a release is decided. It was fully understood that any Winter 22 errors would need a dedicated 2.15 release for fixes, but that the next release after that is earmarked currently to be for performance, and what had driven that decision, and if that should affect what the team prioritise off the backlog when it emerges.
+
+* The discussion around performance led to a further query about how any potential performance improvements in the Performance release could be measured i.e. benchmarking and analysing current performance in order to be able to a) discover bottlenecks and b) be confident that subsequent changes have improved things.
+
+* AF presented an architectural walk through of DLRS, covering the major UI features and how the various available options change the flow through the code, which was well received by all.
+
+**Actions:**
+
+* DR to facilitate the merging of the two outstanding PRs from SK - this is now done
+
+* SK to create beta package for Winter 22 testing - this is now done
+
+* AB to confirm with JB about the intended flow of items from the issues board to the dev team backlog, and then prioritisation with regard to release theme
+
+* DR to investigate with CO'B about the feasibility/precedents for LDV orgs in these projects in order to aid performance testing
+
+* AF to action the outstanding multicurrency PR so that the PR is closed but the branch is retained.
 
 **(1) 16th SEPTEMBER**
 **Attendees:** SK, DR, AF, P, RB, RD, AB
