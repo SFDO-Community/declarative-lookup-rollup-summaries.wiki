@@ -53,10 +53,12 @@ The DLRS volunteers are broken up into several teams:
 ## Monthly DLRS meeting - 3rd Tuesday at 11am Eastern Time
 * Get check-ins from each team
 * Set goals for the Releases
+* [Meeting notes](https://github.com/SFDO-Community/declarative-lookup-rollup-summaries/wiki/DLRS-Monthly-Meeting)
 
 ## Bi-Weekly Dev Office Hours - Every other Thursday at 11am Eastern Time
 * Determine what dev tasks will be included in a Release
 * Work through technical challenges
+* [Meeting notes](https://github.com/SFDO-Community/declarative-lookup-rollup-summaries/wiki/Dev-Office-Hours)
 
 # Project Management (Gettin stuff done!)
 
