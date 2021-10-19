@@ -1,5 +1,20 @@
 Notes and actions from the fortnightly dev office hours call:
 
+**(3) 14th OCTOBER**
+** Attendees:** SF, AF, SD, BF, P, AB
+
+**Points discussed:**
+
+* Outstanding PRs have been reviewed by AF, two are good to progress, but will need to be brought into the new format, conflicts resolved etc. before merge. Those items have been added to the project backlog.
+
+* Definitions of Done and Ready were discussed, but it was felt that populating the backlog was more important for now. Once this is done, we can create a draft DoD detailing what the tooling already enforces and collaborate as a team upon that, and the DoR. Any DoR though might impact the existing issues log and invalidate them, so some leeway may need to be given where the issues already existed.
+
+* The issues marked with Performance were reviewed, and selected items were brought formally into the dev project board.
+
+**Actions:**
+
+Team to pick up items and start working on them!
+
 **(2) 30th SEPTEMBER**
 ** Attendees:** SF, DR, AF, RS, SC, P, AB
 
