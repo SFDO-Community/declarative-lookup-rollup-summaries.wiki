@@ -62,5 +62,5 @@ _Next Steps_
 
 ## Resources
 * Survey - October 2021 https://forms.gle/k4Ub6fBr1heSUTiNA
-** Tweet to share survey https://twitter.com/MelanieTolomeo/status/1451017890640146433
-** Survey results - October 2021 (Coming soon, need to remove people's contact information)
+* Tweet to share survey https://twitter.com/MelanieTolomeo/status/1451017890640146433
+* Survey results - October 2021 (Coming soon, need to remove people's contact information)
