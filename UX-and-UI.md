@@ -1,14 +1,12 @@
 _Under Construction_
 
-# UX/UI Information
-
-## Introduction
+# Introduction
 The goal of this group is to improve the user experience and user interface of the open source Declarative Lookup Rollup Summaries tool.
 
 ***
 
-## Abridged Community Feedback
-### Positives
+# Abridged Community Feedback
+## Positives
 * Free
 * Flexibility, can roll up any object with lookup relationships
 * Can be deployed by change sets
@@ -17,7 +15,7 @@ The goal of this group is to improve the user experience and user interface of t
 * Concatenates fields
 * Fills functionality gap of Salesforce (including rollup fields and NPSP)
 
-### Problems
+## Problems
 * Run into Apex limits
 * Hard to write SOQL
 * Sometimes doesn't work well with formula fields
@@ -26,7 +24,7 @@ The goal of this group is to improve the user experience and user interface of t
 * Learning curve
 * Hard to know when new version is out
 
-### Potential Improvements
+## Potential Improvements
 * Add Clone button to Manage Lookup Rollup Summaries (MLRS) page
 * Make errors and logs more user friendly
 * Add help text in Lightning (MLRS)
@@ -40,7 +38,7 @@ The goal of this group is to improve the user experience and user interface of t
 
 ***
 
-## Log
+# Meeting Log
 10.25.21
 
 During the virtual sprint last week, we had a focus group on UX/UI and also conducted a general DLRS survey.
@@ -55,19 +53,20 @@ _Next Steps_
 
 ***
 
-## Team
+# Team
 * Melanie
 * Vicki
 * David
 
 ***
 
-## Misc. Notes
+# Misc. Notes
 * Cori has offered help with UX/UI wireframing from the Salesforce team (pro bono support).
 
 ***
 
-## Resources
+# Resources
+## Survey
 * Survey - October 2021 https://forms.gle/k4Ub6fBr1heSUTiNA
 * Tweet to share survey https://twitter.com/MelanieTolomeo/status/1451017890640146433
 * Survey results - October 2021 (Coming soon, need to remove people's contact information)
