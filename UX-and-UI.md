@@ -5,7 +5,7 @@ The goal of this group is to improve the user experience and user interface of t
 
 ***
 
-# Abridged Community Feedback
+# Community Feedback
 ## Use Cases
 * Counting
 * Monitoring
