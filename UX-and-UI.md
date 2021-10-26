@@ -80,4 +80,4 @@ _Next Steps_
 * Survey results (anonymized) - https://docs.google.com/spreadsheets/d/1neDWMt1iHXuX_A4HZ0dFtnUuOijVYmm4pvb8sKifryo/edit?usp=sharing
 * Aggregated pain-point list from survey - https://docs.google.com/spreadsheets/d/1rGGvAvKei6nbm0d310e4iM8AdkjUdCaSS0K3NiV8rUg/edit#gid=1782096243
 ## Sprint 10.20.21-10.21.21
-* Notes (Also includes recipe session notes) - https://docs.google.com/document/d/1kKHtam-JLrxzS4VCz3D97cW5OOmbMG3bopEMvYO2Gqs/edit?usp=sharing
+* Notes from UX/UI Focus Group - https://docs.google.com/document/d/1kKHtam-JLrxzS4VCz3D97cW5OOmbMG3bopEMvYO2Gqs/edit?usp=sharing
