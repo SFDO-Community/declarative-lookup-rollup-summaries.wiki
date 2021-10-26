@@ -6,6 +6,13 @@ The goal of this group is to improve the user experience and user interface of t
 ***
 
 # Abridged Community Feedback
+## Use Cases
+* Counting
+* Monitoring
+* Complex rollups and aggregation
+* Attendance
+* "Most recent record"
+
 ## Positives
 * Free
 * Flexibility, can roll up any object with lookup relationships
@@ -14,6 +21,7 @@ The goal of this group is to improve the user experience and user interface of t
 * Writes test classes
 * Concatenates fields
 * Fills functionality gap of Salesforce (including rollup fields and NPSP)
+* Relative date filters ("THIS MONTH")
 
 ## Problems
 * Run into Apex limits
@@ -66,7 +74,10 @@ _Next Steps_
 ***
 
 # Resources
-## Survey
-* Survey - October 2021 https://forms.gle/k4Ub6fBr1heSUTiNA
-* Tweet to share survey https://twitter.com/MelanieTolomeo/status/1451017890640146433
-* Survey results - October 2021 (Coming soon, need to remove people's contact information)
+## Survey - October 2021
+* Survey Questions (Google Form) - https://forms.gle/k4Ub6fBr1heSUTiNA
+* Tweet to share survey - https://twitter.com/MelanieTolomeo/status/1451017890640146433
+* Survey results (anonymized) - https://docs.google.com/spreadsheets/d/1neDWMt1iHXuX_A4HZ0dFtnUuOijVYmm4pvb8sKifryo/edit?usp=sharing
+* Aggregated pain-point list from survey - https://docs.google.com/spreadsheets/d/1rGGvAvKei6nbm0d310e4iM8AdkjUdCaSS0K3NiV8rUg/edit#gid=1782096243
+## Sprint 10.20.21-10.21.21
+* Notes (Also includes recipe session notes) - https://docs.google.com/document/d/1kKHtam-JLrxzS4VCz3D97cW5OOmbMG3bopEMvYO2Gqs/edit?usp=sharing
