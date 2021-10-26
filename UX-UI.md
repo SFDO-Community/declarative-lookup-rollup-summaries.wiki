@@ -42,6 +42,7 @@ The goal of this group is to improve the user experience and user interface of t
 
 ## Log
 10.25.21
+
 During the virtual sprint last week, we had a focus group on UX/UI and also conducted a general DLRS survey.
 
 The survey time frame will last until October 31st 2021.
@@ -50,8 +51,7 @@ Today, Vicki and Melanie met with Cori to discuss next steps.
 
 _Next Steps_
 * We are recruiting participants from the survey who expressed interest. We are leaning towards finding participants for UX/UI but also helping to recruit for other areas such as development and marketing.
-* Attend developer office hour to start prioritizing functionality
-
+* Attend developer office hour to start prioritizing functionality.
 
 ***
 
@@ -59,6 +59,13 @@ _Next Steps_
 * Melanie
 * Vicki
 * David
+
+***
+
+## Misc. Notes
+* Cori has offered help with UX/UI wireframing from the Salesforce team (pro bono support).
+
+***
 
 ## Resources
 * Survey - October 2021 https://forms.gle/k4Ub6fBr1heSUTiNA
