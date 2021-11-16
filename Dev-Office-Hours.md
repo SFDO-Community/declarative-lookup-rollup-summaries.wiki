@@ -1,7 +1,59 @@
 Notes and actions from the fortnightly dev office hours call:
 
+**(5) 25th NOVEMBER**
+**AGENDA**
+
+**(4) 11th NOVEMBER**
+** Attendees:** AF, SK, DR, RS, MT, VM-H, BF, AB
+
+**Points discussed:**
+
+* AB intended to demo the functionality in the new creation wizard PR, SFDX issues, will create a video instead.
+
+* It was suggested that it could be possible to incorporate some feedback from the UX survey into the same PR (e.g. revising some technical field labels)
+
+* Potential future spike for LWC conversion
+	(Doug Ayers' Mass Action Scheduler LWC tool looks to have worked out how to use the Metadata API with LWC) - AF to provide link
+
+* Ask JB to record next monthly call as AF unable to join due to customer commitments
+
+* Catch up with SC re: progress on Metadata PR
+* Later update: PR ready for review
+
+* 2.15 release status review:
+	- all done from our side, beta package is ready
+	- smoke testing needs to be done - Cori has asked
+	- once confirmed, this will be the proper release
+	- will now use the MetaDeploy functionality, maybe need a parallel option in the readme for the install link
+
+* SK needing access to an org to pull down data for setting up test data
+
+* AF will help out with API upgrade to inform where these changes are, let’s go for 53?
+
+* DX project enforcing API 48 at the moment
+
+* AF/DR to investigate if there’s a GUI-based SOQL generator
+
+* AF: performance is as much about education understanding whether the tool is being used correctly in the first place (i.e. does it have to be real time every time, or scheduled weekly) as actual performance issues
+
+* AF: for comment about tests needing to be written, could link community information into the UI
+
+* SK/AF: can we investigate if there’s some way of making DLRS and NPSP work nicely together, or even add the DLRS into the trigger handler? - TDTM (Table Driven Trigger Management)
+	- set rollup to dev mode, allows you to not deploy a trigger, but need to call API, so could call from TDTM plug in
+
+* AF: clone seems like a quick win, wizard for a pilot, welcome page one as well
+
+* We are in a position now to set up some processes around the backlog
+
+**Actions:**
+
+* AF to provide links for the Mass Action Scheduler
+* AB to provide video of new creation wizard in action
+* AB to instigate backlog maintenance processes
+* Team to carry on pushing items through the project for 2.16
+
 **(3) 14th OCTOBER**
-** Attendees:** SF, AF, SD, BF, P, AB
+** Attendees:** SK, AF, SD, BF, P, AB
 
 **Points discussed:**
 
