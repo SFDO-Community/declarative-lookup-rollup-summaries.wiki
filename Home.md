@@ -6,7 +6,7 @@ Welcome to the declarative-lookup-rollup-summaries wiki!
 
 # Installing DLRS
 
-You can either install the [managed package](https://github.com/afawcett/declarative-lookup-rollup-summaries#packaged-release-history) which will save you space against your app and tab limits, or you can install the latest unmanaged package into Production or a Sandbox with the links in the [Package Release History in the README](https://github.com/afawcett/declarative-lookup-rollup-summaries/blob/master/README.markdown)
+You can install the [managed package](https://github.com/afawcett/declarative-lookup-rollup-summaries#packaged-release-history) which will save you space against your app and tab limits.
 
 Here is the App and Objects that are installed. You can see there are two permission sets that can be used to give access.
 ![Installed Components](https://raw.githubusercontent.com/wiki/afawcett/declarative-lookup-rollup-summaries/images/InstalledComponents.PNG)
