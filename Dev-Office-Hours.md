@@ -1,7 +1,20 @@
 Notes and actions from the fortnightly dev office hours call:
 
+**(6) 9th DECEMBER**
+** Attendees:** TD, MM, AF, AB
+
+**Points discussed:**
+* TD has raised PR 1081 for the conversion of issue 803 into the new repo, requires code review & testing
+* Noticed some tooling changes locally, didn't commit but we'll ask DR & SK what the best approach is there
+* Also discussed Apex code standards (JS Lint equivalent) - do we have anything automated/do we have a standard?
+
 **(5) 25th NOVEMBER**
-**AGENDA**
+** Attendees:** MH, MM, RS, AB
+
+**Points discussed:**
+* RS confirmed that whilst busy currently, hoping to pick up the NPSP TDTM work in early December
+
+* No other significant topics to be raised this time.
 
 **(4) 11th NOVEMBER**
 ** Attendees:** AF, SK, DR, RS, MT, VM-H, BF, AB
