@@ -1,5 +1,23 @@
 Notes and actions from the fortnightly dev office hours call:
 
+**(8) 20th JANUARY**
+** Attendees: **
+
+**Points discussed: **
+
+
+
+**(7) 6th JANUARY**
+** No attendees**
+
+** Points raised:**
+* Testing: we’ve handed over the three Dev Done items for testing, keep an eye out for feedback from those
+* Code review: SC's PR has been reviewed and I believe the actions implemented so we need a final pass to confirm those changes (
+* Code review: the other two PRs are available for review, but may well change as a result of test/UX feedback. However, if anyone wishes to take a first pass beforehand, please feel free, just note in here so that we don’t duplicate efforts
+* Backlog: there are still items to pick up from the backlog. Feel free to allocate yourself to one and take it on. As mentioned before, the CDC one is more of a spike than a story, it will almost certainly generate further tasks, but is ideal for multiple people to get on to explore the possibilities
+* TDTM item: Moved that to In Progress as it was confirmed in the team call that meetings have been had, do manipulate it back if you feel that’s incorrect
+* Time/format of call: as ever, if Slack Huddle or the call time isn’t working, do shout. We can reassess when and how we do it to work for as many people as possible
+
 **(6) 9th DECEMBER**
 ** Attendees:** TD, MM, AF, AB
 
