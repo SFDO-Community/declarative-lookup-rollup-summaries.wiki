@@ -1,7 +1,7 @@
 Notes and actions from the fortnightly dev office hours call:
 
 **(8) 20th JANUARY**
-** Attendees: **
+**Attendees:**
 
 **Points discussed: **
 
@@ -10,7 +10,7 @@ Notes and actions from the fortnightly dev office hours call:
 **(7) 6th JANUARY**
 ** No attendees**
 
-** Points raised:**
+**Points raised:**
 * Testing: we’ve handed over the three Dev Done items for testing, keep an eye out for feedback from those
 * Code review: SC's PR has been reviewed and I believe the actions implemented so we need a final pass to confirm those changes (
 * Code review: the other two PRs are available for review, but may well change as a result of test/UX feedback. However, if anyone wishes to take a first pass beforehand, please feel free, just note in here so that we don’t duplicate efforts
