@@ -3,7 +3,7 @@ Notes and actions from the fortnightly dev office hours call:
 **(8) 20th JANUARY**
 **Attendees:**
 
-**Points discussed: **
+**Points discussed:**
 
 
 
