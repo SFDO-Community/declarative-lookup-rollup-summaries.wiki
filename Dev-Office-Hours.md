@@ -19,7 +19,7 @@ Notes and actions from the fortnightly dev office hours call:
 * Time/format of call: as ever, if Slack Huddle or the call time isn’t working, do shout. We can reassess when and how we do it to work for as many people as possible
 
 **(6) 9th DECEMBER**
-** Attendees:** TD, MM, AF, AB
+**Attendees:** TD, MM, AF, AB
 
 **Points discussed:**
 * TD has raised PR 1081 for the conversion of issue 803 into the new repo, requires code review & testing
@@ -27,7 +27,7 @@ Notes and actions from the fortnightly dev office hours call:
 * Also discussed Apex code standards (JS Lint equivalent) - do we have anything automated/do we have a standard?
 
 **(5) 25th NOVEMBER**
-** Attendees:** MH, MM, RS, AB
+**Attendees:** MH, MM, RS, AB
 
 **Points discussed:**
 * RS confirmed that whilst busy currently, hoping to pick up the NPSP TDTM work in early December
@@ -35,7 +35,7 @@ Notes and actions from the fortnightly dev office hours call:
 * No other significant topics to be raised this time.
 
 **(4) 11th NOVEMBER**
-** Attendees:** AF, SK, DR, RS, MT, VM-H, BF, AB
+**Attendees:** AF, SK, DR, RS, MT, VM-H, BF, AB
 
 **Points discussed:**
 
@@ -84,7 +84,7 @@ Notes and actions from the fortnightly dev office hours call:
 * Team to carry on pushing items through the project for 2.16
 
 **(3) 14th OCTOBER**
-** Attendees:** SK, AF, SD, BF, P, AB
+**Attendees:** SK, AF, SD, BF, P, AB
 
 **Points discussed:**
 
@@ -99,7 +99,7 @@ Notes and actions from the fortnightly dev office hours call:
 Team to pick up items and start working on them!
 
 **(2) 30th SEPTEMBER**
-** Attendees:** SF, DR, AF, RS, SC, P, AB
+**Attendees:** SF, DR, AF, RS, SC, P, AB
 
 **Points discussed:**
 
