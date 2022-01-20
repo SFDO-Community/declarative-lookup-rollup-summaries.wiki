@@ -5,7 +5,10 @@ Notes and actions from the fortnightly dev office hours call:
 
 **Points discussed:**
 
-
+* Flow of stories through testing, UX review now under way
+* Code review tasks still to be done
+* CDC starter now available if anyone wants to investigate (I am happy to go through it with you) - I will also write up the details of the discussion I had with AF.
+* Metecho vs CLI?
 
 **(7) 6th JANUARY**
 ** No attendees**
