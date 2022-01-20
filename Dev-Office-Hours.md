@@ -1,10 +1,20 @@
 Notes and actions from the fortnightly dev office hours call:
 
-**(8) 20th JANUARY**
+
+**(8) 20th JANUARY 2022**
 **Attendees:**
+RS,AF,CSK,DR,MK,MT,CO
 
 **Points discussed:**
+* Metecho would work for QA. Point-and-click, for admins, would replace VSCode / CLI. Populates scratch org with tool + sample data
+** Metecho instructions (Riley): _We can use metecho as it stands now to test the current beta releases without needing to update the github repo._
+_As long as you have read access to the open source commons project (If you dont contact Cori) and you will see DLRS after logging in with your github account here: https://metecho.herokuapp.com_
+_After selecting "DLRS" you currently need to create an Epic for each branch, to do so select "Create an Epic" and choose "Use existing GitHub branch", select the respective branch from the dropdown and name the Epic. There can only be one Epic per branch so if the branch doesnt show up then look at the existing Epics. The future goal is to have an Epic created for each release and a task for each feature in the release, however this will require the dev team to parent future releases differently._
+_Once you open the newly created Epic then you can select "Create Scratch Org" which could take as long 15 minutes._
+* Metecho resources in dlrs-community-general Slack
+* Plan to move to Lightning Web Components, but can cause technical issues, since product was built on Visualforce
 
+**Agenda**
 * Flow of stories through testing, UX review now under way
 * Code review tasks still to be done
 * CDC starter now available if anyone wants to investigate (I am happy to go through it with you) - I will also write up the details of the discussion I had with AF.
