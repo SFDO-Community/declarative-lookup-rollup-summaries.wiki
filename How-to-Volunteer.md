@@ -3,7 +3,7 @@ Want to volunteer with DLRS? We have a number of committees, including Engineeri
 # About Volunteering
 Volunteering is a great way to learn new skills and give back to the community.
 
-# Benefits of Volunteering
+## Benefits of Volunteering
 * Contributing to the community
 * Expanding your network and engaging with others
 * Opportunities to learn and grow
