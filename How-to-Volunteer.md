@@ -1,13 +1,7 @@
 Want to volunteer with DLRS? We have a number of committees, including Engineering, UX/UI, Marketing, Volunteer Relations, and more!
 
 # About Volunteering
-There are a few ways in which passionate DLRS users (like you) can get involved. 
-
-# Options for Volunteering
-Volunteers can participate:
-a. 3-4 times per year at the Open Source Community Sprints
-and/or
-b. On an ongoing basis (detailed below)
+Volunteering is a great way to learn new skills and give back to the community.
 
 # Benefits of Volunteering
 * Contributing to the community
@@ -19,17 +13,17 @@ b. On an ongoing basis (detailed below)
 # Requirements of Volunteering
 * Github account (we'll walk you through this!) 
 * Time Commitment: 
-** 
-** 1-4 hours per month, optional monthly meeting on the third Tuesday of every month
+** Option 1: At sprints 3-4 times per year. Sprints are generally two days, in-person or virtual.
+** Option 2: On an ongoing basis, 1-4 hours per month. Optional monthly meeting on the third Tuesday of every month and 2x per month development team office hours.
 
 # Committees/Roles Needed
-* *Volunteer Relations* - (BRAND NEW COMMITTEE) - Volunteer recruitment, training and onboarding, happiness
-* *UX/UI* - User research, design, and UX writing (in-app guidance, error messages, etc.)
-* *Marketing* - (BRAND NEW COMMITTEE) Promotion, social media, creating buzz around releases
-* *Community Support* - Assisting with questions and community-building in the Trailblazer Community Group
-* *Development/Engineering* - Developing the product, writing the code
-* *Testing/Quality Engineering* - Testing the product before release
-* *Documentation* - Writing documentation, including "recipe" book
-* *General* - Support wherever needed
+* **Volunteer Relations** - (BRAND NEW COMMITTEE) - Volunteer recruitment, training and onboarding, happiness
+* **UX/UI** - User research, design, and UX writing (in-app guidance, error messages, etc.)
+* **Marketing** - (BRAND NEW COMMITTEE) Promotion, social media, creating buzz around releases
+* **Community Support** - Assisting with questions and community-building in the Trailblazer Community Group
+* **Development/Engineering** - Developing the product, writing the code
+* **Testing/Quality Engineering** - Testing the product before release
+* **Documentation** - Writing documentation, including "recipe" book
+* **General** - Support wherever needed
 
 [Fill out the Volunteer Interest Form here!](https://docs.google.com/forms/d/e/1FAIpQLSf-4PQR4pP36ki0A1cm8BVsgzg2BnpPhzfF-e8BD3E8fEjNjg/viewform)
