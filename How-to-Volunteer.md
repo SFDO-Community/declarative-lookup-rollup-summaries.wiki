@@ -1,5 +1,3 @@
-![DLRS Logo](https://files.slack.com/files-pri/T7T5PNK3P-F02M0LBSXGE/draft_5_badge_graphic_for_open_source_commons_team_-_dlrs_-_00308867_badge_graphic_for_open_source_commons_team_-_dlrs_-_00308867.png)
-
 Want to volunteer with DLRS? We have a number of committees, including Engineering, UX/UI, Marketing, Volunteer Relations, and more!
 
 # About Volunteering
