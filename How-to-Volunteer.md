@@ -22,9 +22,10 @@ Volunteering is a great way to learn new skills and give back to the community.
 * **UX/UI** - User research, design, and UX writing (in-app guidance, error messages, etc.)
 * **Marketing** - (BRAND NEW COMMITTEE) Promotion, social media, creating buzz around releases
 * **Community Support** - Assisting with questions and community-building in the Trailblazer Community Group
-* **Development/Engineering** - Developing the product, writing the code
-* **Testing/Quality Engineering** - Testing the product before release
+* **Development/Engineering** - Developing the product, writing the code, preparing for releases
+* **Testing/Quality Engineering** - Testing the product before releases
 * **Documentation** - Writing documentation, including "recipe" book
+* **Project Management** - Help out our project manager with guiding the project
 * **General** - Support wherever needed
 
 # Want to Volunteer?
