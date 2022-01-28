@@ -13,8 +13,8 @@ Volunteering is a great way to learn new skills and give back to the community.
 # Requirements of Volunteering
 * Github account (we'll walk you through this!) 
 * Time Commitment: 
-- Option 1: At sprints 3-4 times per year. Sprints are generally two days, in-person or virtual.
-- Option 2: On an ongoing basis, 1-4 hours per month. Optional monthly meeting on the third Tuesday of every month and 2x per month development team office hours.
+    - Option 1: At sprints 3-4 times per year. Sprints are generally two days, in-person or virtual.
+    - Option 2: On an ongoing basis, 1-4 hours per month. Optional monthly meeting on the third Tuesday of every month and 2x per month development team office hours.
 
 # Committees/Roles Needed
 * **Volunteer Relations** - (BRAND NEW COMMITTEE) - Volunteer recruitment, training and onboarding, happiness
