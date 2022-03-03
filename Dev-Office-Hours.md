@@ -1,5 +1,11 @@
 Notes and actions from the fortnightly dev office hours call:
 
+**(10) 17th FEBRUARY 2022**
+**Points discussed:**
+* Who should merge pull requests? -> Agreement that we should have a group set up for a subset of users to have the merge privilege assigned. AB to co-ordinate.
+* TDTM is progressing well, potential to split into 2 parts whereby one could be released earlier, but strong preference currently for delivering all at once. RS to demo once in a suitable state.
+* MT raised a question about customers volunteering for early/beta testing. Will validate if there's a process with JB.
+* Setup of LDV org still on the table, org can be sourced easily, we need data and then a build process change. AB to co-ordinate data gathering, DR is fully aware of the options available re: build & deployment.
 
 **(8) 20th JANUARY 2022**
 **Attendees:**
