@@ -20,3 +20,20 @@ Vicki Moritz-Henry |  Marketing
 
 
 ### Project Team Accomplishments
+**Day 1**  
+Documentation 
+- Created tagging system for recipes 
+- Added new recipes 
+- Started revising/reviewing user guide  
+
+Marketing 
+- Set up medium and lastpass 
+- Draft of release blog  
+
+QA
+- Documented testing 
+- Spun up Metecho Epic and task to build objects and roll ups  
+
+Development
+- Scoped the new LWC Editor and started on Dev Tasks to deliver that
+
