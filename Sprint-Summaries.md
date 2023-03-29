@@ -3,7 +3,6 @@
 ### Project Team
 Full Name             | Working Group 
 ------------          |-------------   
-Nick Lindberg         |  
-Shari Carlson         | 
+Shari Carlson       |  
 
 ### Project Team Accomplishments
