@@ -20,7 +20,7 @@ Vicki Moritz-Henry |  Marketing
 
 
 ### Project Team Accomplishments
-**Day 1**  
+#### Day 1  
 Documentation 
 - Created tagging system for recipes 
 - Added new recipes 
@@ -37,3 +37,18 @@ QA
 Development
 - Scoped the new LWC Editor and started on Dev Tasks to deliver that
 
+#### Day 2  
+Documentation  
+- Added new recipes 
+- Continued revising/reviewing user guide 
+- Created instructions for updating pages  
+
+Marketing 
+- Reviewed and prepared release blog for publishing  
+
+QA
+- Continued work in Metecho and GitHub branch
+- Created QA project in GitHub  
+
+Development
+- Built functional LWC based Wizard
