@@ -24,14 +24,14 @@ Elizabeth Bochanski | Quality Assurance
 
 ### Project Team Accomplishments
 
-Documentation 
+#### Documentation 
 - Moved documentation to GitHUb
--  
-
-Marketing 
 - 
 
-QA
+#### Marketing 
+- 
+
+#### QA
 -  
 
 
