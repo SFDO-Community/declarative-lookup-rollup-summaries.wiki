@@ -9,7 +9,17 @@ Michael Kolodner   | Quality Assurance - lead
 Melanie Tolomeo      |  Marketing - lead
 Dan Kingsley   |  Documentation
 Gina Lee | Documentation
-
+Christie DeBacker | Quality Assurance
+Janet Berry | Quality Assurance
+Michelle Hansen | Quality Assurance
+Shubangi Chinchansure | Quality Assurance
+Poorima Soni | Quality Assurance
+Gitanjali Mulay | Quality Assurance
+Lexi Taber | Quality Assurance
+Jianping Zhong | Quality Assurance
+Joe Brownstein | Quality Assurance
+Celine Domingo | Quality Assurance
+Elizabeth Bochanski | Quality Assurance
 
 
 ### Project Team Accomplishments
