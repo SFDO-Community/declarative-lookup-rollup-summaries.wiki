@@ -20,7 +20,12 @@ Jianping Zhong | Quality Assurance
 Joe Brownstein | Quality Assurance
 Celine Domingo | Quality Assurance
 Elizabeth Bochanski | Quality Assurance
-
+Ana de Leon Cruz | Marketing
+Bill Florio  | Marketing
+Zina Seletskaya  | Marketing
+Theodore Lau  | Marketing
+Michelle Stokely  | Marketing
+Giancarlo Berroya  | Marketing
 
 ### Project Team Accomplishments
 
