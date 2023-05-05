@@ -1,3 +1,30 @@
+# May 2023 New York Sprint
+
+
+### Project Team
+Full Name             | Working Group 
+------------          |-------------   
+Shari Carlson    |  Documentation - lead
+Michael Kolodner   | Quality Assurance - lead 
+Melanie Tolomeo      |  Marketing - lead
+Dan Kingsley   |  Documentation
+Gina Lee | Documentation
+
+
+
+### Project Team Accomplishments
+Documentation 
+- Moved documentation to GitHUb
+-  
+
+Marketing 
+- 
+
+QA
+-  
+
+
+
 # March 2023 Virtual Sprint 
 
 ### Project Team
