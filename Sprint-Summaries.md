@@ -30,14 +30,21 @@ Giancarlo Berroya  | Marketing
 ### Project Team Accomplishments
 
 #### Documentation 
-- Moved documentation to GitHUb
-- 
+- Moved documentation created at previous sprints to GitHUb
+- Next step: Review documentation on Pages
 
 #### Marketing 
-- 
+- We brainstormed and defined the following:
+  - Benefits and unique selling propositions of DLRS. Some benefits are that it's free and increases functionality of Salesforce
+  - Ideal customer personas, such as admin and solution architect
+  - Ways to reach people, such as Discord, Reddit, and an MVP/influencer program
+  - Pain points, such as the wordy name and awareness issues of both the product and new releases, and how to solve them.
+- Team members also noted some UX issues which we will share with the core DLRS development team.
+- Next step: Continue work on Marketing Plan
 
 #### QA
--  
+-  Built out test scripts backlogs
+- Next step: work with Dev to automate
 
 
 
